@@ -99,7 +99,7 @@ services:
     restart: unless-stopped
 
   fail2ban-ui:
-    image: swissmakers/fail2ban-ui:v1.6.1
+    image: swissmakers/fail2ban-ui:v1.6.2
     container_name: fail2ban-ui
     hostname: fail2ban-ui
     depends_on:
