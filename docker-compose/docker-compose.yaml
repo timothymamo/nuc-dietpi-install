@@ -701,7 +701,7 @@ services:
     restart: unless-stopped
 
   plex:
-    image: linuxserver/plex:1.43.5
+    image: linuxserver/plex:1.43.6
     container_name: plex
     hostname: plex
     depends_on:
