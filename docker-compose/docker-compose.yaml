@@ -728,7 +728,7 @@ services:
     restart: unless-stopped
   
   bazarr:
-    image: ghcr.io/lavx/bazarr:2.7.2
+    image: ghcr.io/lavx/bazarr:2.8.0
     container_name: bazarr
     hostname: bazarr
     environment:
