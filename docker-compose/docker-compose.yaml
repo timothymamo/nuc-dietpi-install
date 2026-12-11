@@ -351,7 +351,7 @@ services:
       #    restart: unless-stopped
 
   influxdb:
-    image: influxdb:2.10.1
+    image: influxdb:2.10.3
     container_name: influxdb
     hostname: influxdb
     depends_on:
