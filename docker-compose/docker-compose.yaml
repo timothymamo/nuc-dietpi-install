@@ -1,7 +1,7 @@
 services:
 
   web:
-    image: traefik:v3.8.2
+    image: traefik:v3.8.3
     container_name: web
     hostname: web
     security_opt:
