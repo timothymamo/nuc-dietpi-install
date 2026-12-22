@@ -846,6 +846,13 @@ networks:
   media-net:
     name: media-net
     driver: bridge
+    # Pinned because SABnzbd's xff_trusted_hosts has to list the network
+    # Traefik reaches it from, and must keep matching if the network is ever
+    # recreated. 172.16.x is outside Docker's default address pools
+    # (172.17-172.31), so no auto-assigned network can take this range first.
+    ipam:
+      config:
+        - subnet: 172.16.10.0/24
   monitoring-net:
     name: monitoring-net
     driver: bridge
